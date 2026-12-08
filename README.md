@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CGL Desk — SSC CGL Aspirant OS
 
 A multi-page Next.js App Router starter for a focused SSC CGL preparation workspace.
@@ -15,6 +16,21 @@ A multi-page Next.js App Router starter for a focused SSC CGL preparation worksp
 ## Requirements
 - Node.js 20.9+ recommended
 - npm
+=======
+# SSC CGL Aspirant OS
+
+A multi-page SSC CGL preparation dashboard built with Next.js App Router, React, TypeScript, Tailwind CSS, Lucide icons, and Recharts.
+
+## Features
+- Dashboard with daily progress, subject performance, and upcoming tasks
+- Daily practice with topic-based questions
+- Current affairs reading area (sample/demo content)
+- Previous-year question collection (sample/demo content)
+- Mock-test overview
+- Performance analytics and charts
+- Study planner
+- Learning resources
+>>>>>>> a5b183a3091e42f00fcd851e726aef117e8de79c
 
 ## Run locally
 ```bash
@@ -23,6 +39,7 @@ npm run dev
 ```
 Open http://localhost:3000.
 
+<<<<<<< HEAD
 ## Production build
 ```bash
 npm run build
@@ -48,3 +65,7 @@ This is a front-end MVP foundation with sample content. The current affairs card
 
 ## Suggested next architecture step
 Use PostgreSQL + Prisma for durable relational data, Auth.js or a managed auth provider for sign-in, and a protected `/admin` area for question and current-affairs publishing. Keep the App Router server-first; add client components only for interactive quiz, filters, charts and checklists.
+=======
+## Notes
+This is a front-end MVP. Question banks, current-affairs content, mock-test sessions, analytics, and study-plan data are demo data. Authentication, database persistence, live current-affairs ingestion, and full timed test evaluation are not connected yet.
+>>>>>>> a5b183a3091e42f00fcd851e726aef117e8de79c
