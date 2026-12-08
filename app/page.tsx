@@ -17,7 +17,7 @@ export default function Dashboard(){
  </div>
  <div className="grid grid-cols-1 xl:grid-cols-3 gap-5">
  <section className="xl:col-span-2 card">
-  <div className="flex items-center justify-between mb-5"><div><div className="card-title">Today's study targets</div><p className="muted text-xs mt-1">Check off each task as you complete it.</p></div><span className="pill">{Math.round(done.length/tasks.length*100)}% complete</span></div>
+  <div className="flex items-center justify-between mb-5"><div><div className="card-title">Today&apos;s study targets</div><p className="muted text-xs mt-1">Check off each task as you complete it.</p></div><span className="pill">{Math.round(done.length/tasks.length*100)}% complete</span></div>
   <div className="progress mb-4"><span style={{width:`${done.length/tasks.length*100}%`}}/></div>
   <div className="space-y-3">{tasks.map((t,i)=><button onClick={()=>toggle(t)} key={t} className="w-full flex items-center gap-3 text-left p-3 rounded-xl border border-slate-100 hover:bg-slate-50"><span className={`w-5 h-5 rounded-full border flex items-center justify-center ${done.includes(t)?"bg-blue-600 border-blue-600 text-white":"border-slate-300"}`}>{done.includes(t)&&<CheckCircle2 size={14}/>}</span><span className={`text-sm ${done.includes(t)?"line-through text-slate-400":"text-slate-700"}`}>{t}</span><span className="ml-auto text-xs text-slate-400">{["30 min","20 min","15 min","25 min"][i]}</span></button>)}</div>
  </section>
